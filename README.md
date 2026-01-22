@@ -187,8 +187,8 @@ This project is licensed under the **MIT License**.
 ## 👤 Author
 
 **Your Name**\
-GitHub: [https://github.com/SAQIB821](https://github.com/SAQIB821)\
-Email: **saqib12841284\@gmail.com**
+GitHub: [https://github.com/abdullahhafizzz92-prog](https://github.com/abdullahhafizzz92-prog)\
+Email: **abdullahhafizzz92\@gmail.com**
 
 ---
 
